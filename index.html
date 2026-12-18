@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sánchez Web Apps LLC — Custom Web Apps for Your Business</title>
+  <meta name="claude:search" content="Bilingual (English/Spanish) company website for a small web-app developer showcasing four business apps: inventory control, restaurant ordering, painting estimates and barbershop management. Visitors browse features and screenshot galleries in a lightbox, then call, text, WhatsApp or send an inquiry form choosing the app they want. Dark navy hero with orange accents and device mockups; a software agency portfolio and landing page.">
+  <meta name="description" content="Sánchez Web Apps LLC builds bilingual web applications for warehouses, restaurants, painting contractors and barbershops. Inventory control, restaurant orders, painting estimates and salon management.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ Barra de arriba ============ -->
+  <header class="topbar" id="top">
+    <div class="wrap topbar-in">
+      <a href="#top" class="brand" aria-label="Sánchez Web Apps LLC">
+        <span class="logo">SW</span>
+        <span class="brand-text"><strong>Sánchez Web Apps</strong><small>LLC</small></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#apps" data-i18n="nav.apps">Apps</a>
+        <a href="#why" data-i18n="nav.why">Why us</a>
+        <a href="#how" data-i18n="nav.how">How it works</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="top-actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="es">ES</button>
+        </div>
+        <a href="#contact" class="btn btn-sm btn-accent cta-top" data-i18n="nav.cta">Request a demo</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ Portada ============ -->
+  <section class="hero">
+    <div class="hero-glow"></div>
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="kicker light" data-i18n="hero.kicker">Custom web apps for real businesses</p>
+        <h1>
+          <span data-i18n="hero.title1">Software that works</span><br>
+          <span class="grad" data-i18n="hero.title2">the way your business works.</span>
+        </h1>
+        <p class="hero-sub" data-i18n="hero.sub"></p>
+        <div class="hero-btns">
+          <a href="#apps" class="btn btn-accent" data-i18n="hero.btn1">See the apps</a>
+          <a href="#contact" class="btn btn-ghost" data-i18n="hero.btn2">Ask a question</a>
+        </div>
+        <ul class="hero-points">
+          <li><span>📱</span><b data-i18n="hero.p1"></b></li>
+          <li><span>☁️</span><b data-i18n="hero.p2"></b></li>
+          <li><span>🌎</span><b data-i18n="hero.p3"></b></li>
+        </ul>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="laptop">
+          <div class="laptop-screen"><img src="ics-02.jpg" alt=""></div>
+          <div class="laptop-base"></div>
+        </div>
+        <div class="phone phone-a"><img src="rest-01.jpg" alt=""></div>
+        <div class="phone phone-b"><img src="barber-03.jpg" alt=""></div>
+      </div>
+    </div>
+
+    <!-- Fichas rápidas de las 4 apps -->
+    <div class="wrap">
+      <div class="app-chips" id="appChips"></div>
+    </div>
+  </section>
+
+  <!-- ============ Aplicaciones ============ -->
+  <section class="section" id="apps">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker" data-i18n="apps.kicker">Our applications</p>
+        <h2 data-i18n="apps.title"></h2>
+        <p class="sec-sub" data-i18n="apps.sub"></p>
+      </div>
+    </div>
+    <div id="appList"></div>
+  </section>
+
+  <!-- ============ Por qué nosotros ============ -->
+  <section class="section dark" id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker light" data-i18n="why.kicker"></p>
+        <h2 data-i18n="why.title"></h2>
+      </div>
+      <div class="why-grid">
+        <article class="why-card"><span class="why-ic">🔗</span><h3 data-i18n="why.1t"></h3><p data-i18n="why.1d"></p></article>
+        <article class="why-card"><span class="why-ic">⚡</span><h3 data-i18n="why.2t"></h3><p data-i18n="why.2d"></p></article>
+        <article class="why-card"><span class="why-ic">🔒</span><h3 data-i18n="why.3t"></h3><p data-i18n="why.3d"></p></article>
+        <article class="why-card"><span class="why-ic">🌎</span><h3 data-i18n="why.4t"></h3><p data-i18n="why.4d"></p></article>
+        <article class="why-card"><span class="why-ic">🧩</span><h3 data-i18n="why.5t"></h3><p data-i18n="why.5d"></p></article>
+        <article class="why-card"><span class="why-ic">🏭</span><h3 data-i18n="why.6t"></h3><p data-i18n="why.6d"></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Cómo funciona ============ -->
+  <section class="section" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker" data-i18n="how.kicker"></p>
+        <h2 data-i18n="how.title"></h2>
+      </div>
+      <ol class="steps">
+        <li><span class="step-n">1</span><h3 data-i18n="how.1t"></h3><p data-i18n="how.1d"></p></li>
+        <li><span class="step-n">2</span><h3 data-i18n="how.2t"></h3><p data-i18n="how.2d"></p></li>
+        <li><span class="step-n">3</span><h3 data-i18n="how.3t"></h3><p data-i18n="how.3d"></p></li>
+        <li><span class="step-n">4</span><h3 data-i18n="how.4t"></h3><p data-i18n="how.4d"></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ Contacto ============ -->
+  <section class="section contact" id="contact">
+    <div class="wrap contact-in">
+      <div class="contact-info">
+        <p class="kicker light" data-i18n="contact.kicker"></p>
+        <h2 data-i18n="contact.title"></h2>
+        <p class="contact-sub" data-i18n="contact.sub"></p>
+
+        <div class="quick">
+          <a class="quick-btn" id="qCall" href="#">
+            <span class="q-ic">📞</span>
+            <span><small data-i18n="contact.call"></small><b class="js-phone"></b></span>
+          </a>
+          <a class="quick-btn" id="qText" href="#">
+            <span class="q-ic">💬</span>
+            <span><small data-i18n="contact.text"></small><b class="js-phone"></b></span>
+          </a>
+          <a class="quick-btn" id="qWa" href="#" target="_blank" rel="noopener">
+            <span class="q-ic">🟢</span>
+            <span><small data-i18n="contact.whatsapp"></small><b class="js-phone"></b></span>
+          </a>
+          <a class="quick-btn" id="qMail" href="#">
+            <span class="q-ic">✉️</span>
+            <span><small data-i18n="contact.email"></small><b class="js-email"></b></span>
+          </a>
+        </div>
+        <p class="where"><span data-i18n="contact.where"></span> <b class="js-location"></b></p>
+      </div>
+
+      <form class="form" id="contactForm" novalidate>
+        <div class="row2">
+          <label><span data-i18n="form.name"></span>
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label><span data-i18n="form.business"></span>
+            <input type="text" name="business" autocomplete="organization">
+          </label>
+        </div>
+        <div class="row2">
+          <label><span data-i18n="form.email"></span>
+            <input type="email" name="email" autocomplete="email" inputmode="email">
+          </label>
+          <label><span data-i18n="form.phone"></span>
+            <input type="tel" name="phone" autocomplete="tel" inputmode="tel">
+          </label>
+        </div>
+
+        <fieldset>
+          <legend data-i18n="form.interest"></legend>
+          <div class="checks" id="interestChecks"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend data-i18n="form.method"></legend>
+          <div class="radios">
+            <label class="pill"><input type="radio" name="method" value="email" checked><span data-i18n="form.mEmail"></span></label>
+            <label class="pill"><input type="radio" name="method" value="call"><span data-i18n="form.mCall"></span></label>
+            <label class="pill"><input type="radio" name="method" value="text"><span data-i18n="form.mText"></span></label>
+          </div>
+        </fieldset>
+
+        <label><span data-i18n="form.message"></span>
+          <textarea name="message" rows="4" data-i18n-ph="form.msgPh"></textarea>
+        </label>
+
+        <!-- Campo trampa contra spam (oculto) -->
+        <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+
+        <p class="form-msg" id="formMsg" role="status"></p>
+        <button type="submit" class="btn btn-accent btn-block" id="sendBtn" data-i18n="form.send">Send message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ Pie ============ -->
+  <footer class="footer">
+    <div class="wrap foot-in">
+      <a href="#top" class="brand">
+        <span class="logo">SW</span>
+        <span class="brand-text"><strong>Sánchez Web Apps</strong><small>LLC</small></span>
+      </a>
+      <p>© <span id="year"></span> Sánchez Web Apps LLC. <span data-i18n="foot.rights"></span> <span data-i18n="foot.note"></span></p>
+    </div>
+  </footer>
+
+  <!-- ============ Visor de imágenes ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button type="button" class="lb-close" id="lbClose" aria-label="Close">✕</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+    <figure>
+      <img id="lbImg" src="" alt="">
+      <figcaption><span id="lbCap"></span> <small id="lbCount"></small></figcaption>
+    </figure>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="i18n.js"></script>
+  <script src="apps.js"></script>
+  <script src="main.js"></script>
+  <script src="ics-details.js"></script>
+  <script src="gallery.js"></script>
+  <script src="contact.js"></script>
+</body>
+</html>
